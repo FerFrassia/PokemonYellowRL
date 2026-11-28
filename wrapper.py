@@ -6,10 +6,11 @@ import cv2
 
 retro.data.add_custom_integration(str(Path(__file__).parent / "integrations"))
 
-def make_env(max_steps=1000):
+def make_env(max_steps=1000, start_state=None):
 	env = retro.make("PokemonYellow-GameBoy",
-	                 inttype=retro.data.Integrations.CUSTOM_ONLY,
-	                 render_mode="rgb_array")
+                  state=start_state or retro.State.DEFAULT,
+                  inttype=retro.data.Integrations.CUSTOM_ONLY,
+                  render_mode="rgb_array")
 	return ScreenPreprocess(PokemonYellowEnv(env, max_steps=max_steps))
 
 class Movement:

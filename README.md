@@ -5,6 +5,10 @@
   <img src="assets/demo.gif" alt="The trained agent playing" width="480">
 </p>
 
+<p align="center">
+  <img src="assets/map.gif" alt="24 agents exploring the map" width="320">
+</p>
+
 ## Installation
 
 Requires Python 3.10 or newer.
