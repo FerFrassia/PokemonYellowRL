@@ -1,5 +1,5 @@
 <h1 align="center">PokemonYellowRL</h1>
-<p align="center">Agent that plays Pokémon Yellow for the Game Boy Color using PPO</p>
+<p align="center">I programmed an agent that plays Pokémon Yellow for the Game Boy Color using PPO</p>
 
 <p align="center">
   <img src="assets/demo.gif" alt="The trained agent playing" width="480">
